@@ -4,7 +4,7 @@ sqlalchemy[asyncio]==2.1.10
 asyncpg==0.32.0
 httpx==0.29.0
 pydantic==2.14.4
-PyYAML==6.0.4
+PyYAML==6.0.5
 jinja2==3.1.6
 apscheduler==3.11.3
 mcp==2.3.0
